@@ -4,10 +4,12 @@ memory_plan:
   - q0
   - q1
   - q2
+  - q3
   survey_question_texts:
   - Do you like school?
   - Why not?
   - Why?
+  - What would improve your school experience?
 question_groups: {}
 questions:
 - question_name: q0
@@ -28,8 +30,11 @@ questions:
   - other
   question_text: Why?
   question_type: multiple_choice
+- question_name: q3
+  question_text: What would improve your school experience?
+  question_type: free_text
 rule_collection:
-  num_questions: 3
+  num_questions: 4
   question_name_to_index:
     q0: 0
     q1: 1
@@ -55,3 +60,8 @@ rule_collection:
     expression: '{{ q0.answer }}== ''yes'''
     next_q: 2
     priority: 0
+  - before_rule: false
+    current_q: 3
+    expression: 'True'
+    next_q: 4
+    priority: -1
