@@ -1,0 +1,57 @@
+memory_plan:
+  data: {}
+  survey_question_names:
+  - q0
+  - q1
+  - q2
+  survey_question_texts:
+  - Do you like school?
+  - Why not?
+  - Why?
+question_groups: {}
+questions:
+- question_name: q0
+  question_options:
+  - 'yes'
+  - 'no'
+  question_text: Do you like school?
+  question_type: multiple_choice
+- question_name: q1
+  question_options:
+  - killer bees in cafeteria
+  - other
+  question_text: Why not?
+  question_type: multiple_choice
+- question_name: q2
+  question_options:
+  - '**lack*** of killer bees in cafeteria'
+  - other
+  question_text: Why?
+  question_type: multiple_choice
+rule_collection:
+  num_questions: 3
+  question_name_to_index:
+    q0: 0
+    q1: 1
+    q2: 2
+  rules:
+  - before_rule: false
+    current_q: 0
+    expression: 'True'
+    next_q: 1
+    priority: -1
+  - before_rule: false
+    current_q: 1
+    expression: 'True'
+    next_q: 2
+    priority: -1
+  - before_rule: false
+    current_q: 2
+    expression: 'True'
+    next_q: 3
+    priority: -1
+  - before_rule: false
+    current_q: 0
+    expression: '{{ q0.answer }}== ''yes'''
+    next_q: 2
+    priority: 0
