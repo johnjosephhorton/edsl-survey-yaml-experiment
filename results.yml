@@ -1,0 +1,382 @@
+cache: {}
+created_columns: []
+data:
+- agent:
+    traits:
+      status: Joyful
+  answer:
+    how_feeling: OK
+    how_feeling_yesterday: Great
+  cache_keys:
+    how_feeling: Not Applicable
+    how_feeling_yesterday: Not Applicable
+  cache_used_dict:
+    how_feeling: Not Applicable
+    how_feeling_yesterday: Not Applicable
+  comments_dict:
+    how_feeling_comment: This is a real survey response from a human.
+    how_feeling_yesterday_comment: This is a real survey response from a human.
+  generated_tokens:
+    how_feeling_generated_tokens: Not Applicable
+    how_feeling_yesterday_generated_tokens: Not Applicable
+  indices:
+    agent: 0
+    model: 0
+    scenario: 0
+  interview_hash: 2271814932527203089
+  iteration: 0
+  model:
+    inference_service: test
+    model: test
+    parameters:
+      canned_response: Hello world
+      temperature: 0.5
+  order: 0
+  prompt:
+    how_feeling_system_prompt:
+      class_name: Prompt
+      text: NA
+    how_feeling_user_prompt:
+      class_name: Prompt
+      text: NA
+    how_feeling_yesterday_system_prompt:
+      class_name: Prompt
+      text: NA
+    how_feeling_yesterday_user_prompt:
+      class_name: Prompt
+      text: NA
+  question_to_attributes:
+    how_feeling:
+      question_options:
+      - Good
+      - Great
+      - OK
+      - Terrible
+      question_text: How are you this {{ period }}?
+      question_type: multiple_choice
+    how_feeling_yesterday:
+      question_options:
+      - Good
+      - Great
+      - OK
+      - Terrible
+      question_text: How were you feeling yesterday {{ period }}?
+      question_type: multiple_choice
+  raw_model_response:
+    how_feeling_cost: null
+    how_feeling_input_price_per_million_tokens: null
+    how_feeling_input_tokens: null
+    how_feeling_one_usd_buys: NA
+    how_feeling_output_price_per_million_tokens: null
+    how_feeling_output_tokens: null
+    how_feeling_raw_model_response: Not Applicable
+    how_feeling_yesterday_cost: null
+    how_feeling_yesterday_input_price_per_million_tokens: null
+    how_feeling_yesterday_input_tokens: null
+    how_feeling_yesterday_one_usd_buys: NA
+    how_feeling_yesterday_output_price_per_million_tokens: null
+    how_feeling_yesterday_output_tokens: null
+    how_feeling_yesterday_raw_model_response: Not Applicable
+  reasoning_summaries_dict:
+    how_feeling_reasoning_summary: null
+    how_feeling_yesterday_reasoning_summary: null
+  scenario:
+    period: morning
+  validated_dict:
+    how_feeling_validated: true
+    how_feeling_yesterday_validated: true
+- agent:
+    traits:
+      status: Joyful
+  answer:
+    how_feeling: Great
+    how_feeling_yesterday: Good
+  cache_keys:
+    how_feeling: Not Applicable
+    how_feeling_yesterday: Not Applicable
+  cache_used_dict:
+    how_feeling: Not Applicable
+    how_feeling_yesterday: Not Applicable
+  comments_dict:
+    how_feeling_comment: This is a real survey response from a human.
+    how_feeling_yesterday_comment: This is a real survey response from a human.
+  generated_tokens:
+    how_feeling_generated_tokens: Not Applicable
+    how_feeling_yesterday_generated_tokens: Not Applicable
+  indices:
+    agent: 0
+    model: 0
+    scenario: 1
+  interview_hash: 2021345607785940128
+  iteration: 0
+  model:
+    inference_service: test
+    model: test
+    parameters:
+      canned_response: Hello world
+      temperature: 0.5
+  order: 1
+  prompt:
+    how_feeling_system_prompt:
+      class_name: Prompt
+      text: NA
+    how_feeling_user_prompt:
+      class_name: Prompt
+      text: NA
+    how_feeling_yesterday_system_prompt:
+      class_name: Prompt
+      text: NA
+    how_feeling_yesterday_user_prompt:
+      class_name: Prompt
+      text: NA
+  question_to_attributes:
+    how_feeling:
+      question_options:
+      - Good
+      - Great
+      - OK
+      - Terrible
+      question_text: How are you this {{ period }}?
+      question_type: multiple_choice
+    how_feeling_yesterday:
+      question_options:
+      - Good
+      - Great
+      - OK
+      - Terrible
+      question_text: How were you feeling yesterday {{ period }}?
+      question_type: multiple_choice
+  raw_model_response:
+    how_feeling_cost: null
+    how_feeling_input_price_per_million_tokens: null
+    how_feeling_input_tokens: null
+    how_feeling_one_usd_buys: NA
+    how_feeling_output_price_per_million_tokens: null
+    how_feeling_output_tokens: null
+    how_feeling_raw_model_response: Not Applicable
+    how_feeling_yesterday_cost: null
+    how_feeling_yesterday_input_price_per_million_tokens: null
+    how_feeling_yesterday_input_tokens: null
+    how_feeling_yesterday_one_usd_buys: NA
+    how_feeling_yesterday_output_price_per_million_tokens: null
+    how_feeling_yesterday_output_tokens: null
+    how_feeling_yesterday_raw_model_response: Not Applicable
+  reasoning_summaries_dict:
+    how_feeling_reasoning_summary: null
+    how_feeling_yesterday_reasoning_summary: null
+  scenario:
+    period: afternoon
+  validated_dict:
+    how_feeling_validated: true
+    how_feeling_yesterday_validated: true
+- agent:
+    traits:
+      status: Sad
+  answer:
+    how_feeling: Terrible
+    how_feeling_yesterday: OK
+  cache_keys:
+    how_feeling: Not Applicable
+    how_feeling_yesterday: Not Applicable
+  cache_used_dict:
+    how_feeling: Not Applicable
+    how_feeling_yesterday: Not Applicable
+  comments_dict:
+    how_feeling_comment: This is a real survey response from a human.
+    how_feeling_yesterday_comment: This is a real survey response from a human.
+  generated_tokens:
+    how_feeling_generated_tokens: Not Applicable
+    how_feeling_yesterday_generated_tokens: Not Applicable
+  indices:
+    agent: 1
+    model: 0
+    scenario: 0
+  interview_hash: 1840906297819749354
+  iteration: 0
+  model:
+    inference_service: test
+    model: test
+    parameters:
+      canned_response: Hello world
+      temperature: 0.5
+  order: 2
+  prompt:
+    how_feeling_system_prompt:
+      class_name: Prompt
+      text: NA
+    how_feeling_user_prompt:
+      class_name: Prompt
+      text: NA
+    how_feeling_yesterday_system_prompt:
+      class_name: Prompt
+      text: NA
+    how_feeling_yesterday_user_prompt:
+      class_name: Prompt
+      text: NA
+  question_to_attributes:
+    how_feeling:
+      question_options:
+      - Good
+      - Great
+      - OK
+      - Terrible
+      question_text: How are you this {{ period }}?
+      question_type: multiple_choice
+    how_feeling_yesterday:
+      question_options:
+      - Good
+      - Great
+      - OK
+      - Terrible
+      question_text: How were you feeling yesterday {{ period }}?
+      question_type: multiple_choice
+  raw_model_response:
+    how_feeling_cost: null
+    how_feeling_input_price_per_million_tokens: null
+    how_feeling_input_tokens: null
+    how_feeling_one_usd_buys: NA
+    how_feeling_output_price_per_million_tokens: null
+    how_feeling_output_tokens: null
+    how_feeling_raw_model_response: Not Applicable
+    how_feeling_yesterday_cost: null
+    how_feeling_yesterday_input_price_per_million_tokens: null
+    how_feeling_yesterday_input_tokens: null
+    how_feeling_yesterday_one_usd_buys: NA
+    how_feeling_yesterday_output_price_per_million_tokens: null
+    how_feeling_yesterday_output_tokens: null
+    how_feeling_yesterday_raw_model_response: Not Applicable
+  reasoning_summaries_dict:
+    how_feeling_reasoning_summary: null
+    how_feeling_yesterday_reasoning_summary: null
+  scenario:
+    period: morning
+  validated_dict:
+    how_feeling_validated: true
+    how_feeling_yesterday_validated: true
+- agent:
+    traits:
+      status: Sad
+  answer:
+    how_feeling: OK
+    how_feeling_yesterday: Terrible
+  cache_keys:
+    how_feeling: Not Applicable
+    how_feeling_yesterday: Not Applicable
+  cache_used_dict:
+    how_feeling: Not Applicable
+    how_feeling_yesterday: Not Applicable
+  comments_dict:
+    how_feeling_comment: This is a real survey response from a human.
+    how_feeling_yesterday_comment: This is a real survey response from a human.
+  generated_tokens:
+    how_feeling_generated_tokens: Not Applicable
+    how_feeling_yesterday_generated_tokens: Not Applicable
+  indices:
+    agent: 1
+    model: 0
+    scenario: 1
+  interview_hash: 1741297805864991865
+  iteration: 0
+  model:
+    inference_service: test
+    model: test
+    parameters:
+      canned_response: Hello world
+      temperature: 0.5
+  order: 3
+  prompt:
+    how_feeling_system_prompt:
+      class_name: Prompt
+      text: NA
+    how_feeling_user_prompt:
+      class_name: Prompt
+      text: NA
+    how_feeling_yesterday_system_prompt:
+      class_name: Prompt
+      text: NA
+    how_feeling_yesterday_user_prompt:
+      class_name: Prompt
+      text: NA
+  question_to_attributes:
+    how_feeling:
+      question_options:
+      - Good
+      - Great
+      - OK
+      - Terrible
+      question_text: How are you this {{ period }}?
+      question_type: multiple_choice
+    how_feeling_yesterday:
+      question_options:
+      - Good
+      - Great
+      - OK
+      - Terrible
+      question_text: How were you feeling yesterday {{ period }}?
+      question_type: multiple_choice
+  raw_model_response:
+    how_feeling_cost: null
+    how_feeling_input_price_per_million_tokens: null
+    how_feeling_input_tokens: null
+    how_feeling_one_usd_buys: NA
+    how_feeling_output_price_per_million_tokens: null
+    how_feeling_output_tokens: null
+    how_feeling_raw_model_response: Not Applicable
+    how_feeling_yesterday_cost: null
+    how_feeling_yesterday_input_price_per_million_tokens: null
+    how_feeling_yesterday_input_tokens: null
+    how_feeling_yesterday_one_usd_buys: NA
+    how_feeling_yesterday_output_price_per_million_tokens: null
+    how_feeling_yesterday_output_tokens: null
+    how_feeling_yesterday_raw_model_response: Not Applicable
+  reasoning_summaries_dict:
+    how_feeling_reasoning_summary: null
+    how_feeling_yesterday_reasoning_summary: null
+  scenario:
+    period: afternoon
+  validated_dict:
+    how_feeling_validated: true
+    how_feeling_yesterday_validated: true
+survey:
+  memory_plan:
+    data: {}
+    survey_question_names:
+    - how_feeling
+    - how_feeling_yesterday
+    survey_question_texts:
+    - How are you this {{ period }}?
+    - How were you feeling yesterday {{ period }}?
+  question_groups: {}
+  questions:
+  - question_name: how_feeling
+    question_options:
+    - Good
+    - Great
+    - OK
+    - Terrible
+    question_text: How are you this {{ period }}?
+    question_type: multiple_choice
+  - question_name: how_feeling_yesterday
+    question_options:
+    - Good
+    - Great
+    - OK
+    - Terrible
+    question_text: How were you feeling yesterday {{ period }}?
+    question_type: multiple_choice
+  rule_collection:
+    num_questions: 2
+    question_name_to_index:
+      how_feeling: 0
+      how_feeling_yesterday: 1
+    rules:
+    - before_rule: false
+      current_q: 0
+      expression: 'True'
+      next_q: 1
+      priority: -1
+    - before_rule: false
+      current_q: 1
+      expression: 'True'
+      next_q: 2
+      priority: -1
